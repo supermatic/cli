@@ -1,0 +1,44 @@
+{
+  "name": "@supermatic/cli",
+  "version": "0.1.1",
+  "description": "Manage your Supermatic projects with the Supermatic CLI.",
+  "homepage": "https://supermatic.io",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/supermatic/cli.git"
+  },
+  "bin": {
+    "supermatic": "./dist/main.js"
+  },
+  "files": [
+    "./dist"
+  ],
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc --project tsconfig.build.json",
+    "format": "oxfmt",
+    "lint": "oxlint",
+    "prepack": "npm run build",
+    "test": "node --import tsx --import ./test/setup.ts --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "commander": "15.1.0",
+    "supermatic": "0.1.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.6",
+    "oxfmt": "0.79.0",
+    "oxlint": "1.94.0",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}

@@ -1,0 +1,14 @@
+updates:
+  - directory: "/"
+    package-ecosystem: "docker"
+    schedule:
+      interval: "monthly"
+  - directory: "/"
+    package-ecosystem: "github-actions"
+    schedule:
+      interval: "monthly"
+  - directory: "/"
+    package-ecosystem: "npm"
+    schedule:
+      interval: "monthly"
+version: 2
